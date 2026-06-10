@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menue</title>
+    <style>
+             *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background-color: #111;
+            position: sticky;
+            top: 0;
+        }
+        .logo{
+            color: #ff6b00;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        .nav-links{
+            display: flex;
+            gap: 30px;
+        }
+        .nav-links a{
+            text-decoration: none;
+            color: white;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+        .nav-links a:hover{
+            color: #ff6b00;
+        }
+        .menu{
+    padding: 80px 8%;
+    text-align: center;
+    background: #f8f8f8;
+}
+
+.menu h2{
+    color: #ff6b00;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.menu-text{
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.menu-items{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.menu-card{
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.menu-card:hover{
+    transform: translateY(-8px);
+}
+
+.menu-card h3{
+    color: #ff6b00;
+    margin-bottom: 10px;
+}
+
+.menu-card p{
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.menu-card span{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+        .footer{
+            background: #111;
+            color: white;
+            padding: 60px 8% 20px;
+        }
+        .footer-content{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        .footer-section h2,
+        .footer-section h3{
+            color: #ff6b00;
+            margin-bottom: 15px;
+        }
+        .footer-section p{
+            line-height: 1.8;
+            color: #d1d1d1;
+        }
+        .footer-section a{
+            display: block;
+            color: #d1d1d1;
+            text-decoration: none;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+        .footer-section a:hover{
+            color: #ff6b00;
+            transform: translateX(5px);
+        }
+        .footer-bottom{
+            border-top: 1px solid #333;
+            padding-top: 20px;
+            text-align: center;
+            color: #999;
+        }  
+    </style>
+</head>
+<body>
+        <nav class="navbar">
+        <h1 class="logo">🍽 Foodie</h1>
+        <div class="nav-links">
+            <a href="about.html" target="_blank">About Us</a>
+            <a href="index.html" target="_blank">Home</a>
+            <a href="special.html" target="_blank">Special Offers</a>
+            <a href="gallery.html" target="_blank">Gallery</a>
+            <a href="reservations.html" target="_blank">Reservations</a>
+            <a href="contact.html" target="_blank">Contact Us</a>
+            <a href="#" target="_blank">Testimonials</a>
+        </div>
+    </nav>
+    <section class="menu">
+    <h2>Our Menu</h2>
+    <p class="menu-text">
+        Explore our carefully crafted menu featuring fresh ingredients,
+        rich flavors, and dishes made with passion.
+    </p>
+
+    <div class="menu-items">
+
+        <div class="menu-card">
+            <h3>🍕 Margherita Pizza</h3>
+            <p>Fresh mozzarella, tomato sauce, and basil.</p>
+            <span>$12</span>
+        </div>
+
+        <div class="menu-card">
+            <h3>🍔 Classic Burger</h3>
+            <p>Juicy beef patty with cheese and fresh vegetables.</p>
+            <span>$10</span>
+        </div>
+
+        <div class="menu-card">
+            <h3>🍝 Pasta Alfredo</h3>
+            <p>Creamy Alfredo sauce with perfectly cooked pasta.</p>
+            <span>$14</span>
+        </div>
+
+        <div class="menu-card">
+            <h3>🥗 Caesar Salad</h3>
+            <p>Crisp lettuce with parmesan and Caesar dressing.</p>
+            <span>$8</span>
+        </div>
+        <div class="menu-card">
+    <h3>🧀 Mac & Cheese</h3>
+    <p>
+        Creamy macaroni pasta blended with rich cheddar cheese
+        and baked to golden perfection.
+    </p>
+    <span>$11</span>
+</div>
+<div class="menu-card">
+    <h3>🍜 Chicken Chow Mein</h3>
+    <p>
+        Stir-fried Spaghetti tossed with tender chicken,
+        fresh vegetables, and flavorful Asian sauces.
+    </p>
+    <span>$12</span>
+</div>
+<div class="menu-card">
+    <h3>🥪 Club Sandwich</h3>
+    <p>
+        Layers of grilled chicken, fresh lettuce,
+        tomatoes, cheese, and creamy mayo served
+        on toasted bread.
+    </p>
+    <span>$9</span>
+</div>
+
+
+<div class="menu-card">
+    <h3>🍗 Crispy Fried Chicken</h3>
+    <p>
+        Golden, crispy chicken seasoned with special spices,
+        fried to perfection and served hot and fresh.
+    </p>
+    <span>$13</span>
+</div>
+<div class="menu-card">
+    <h3>🍟 Loaded Fries</h3>
+    <p>
+        Crispy golden fries topped with melted cheese,
+        savory chicken bits, and our signature creamy sauce.
+    </p>
+    <span>$8</span>
+</div>
+<div class="menu-card">
+    <h3>🥩 Grilled Steak</h3>
+    <p>
+        Tender, juicy steak grilled to perfection and
+        seasoned with aromatic herbs and spices.
+    </p>
+    <span>$22</span>
+</div>
+<div class="menu-card">
+    <h3>🍢 BBQ Chicken Tikka</h3>
+    <p>
+        Tender chicken marinated in traditional spices,
+        grilled over charcoal for a smoky and delicious flavor.
+    </p>
+    <span>$14</span>
+</div>
+<div class="menu-card">
+    <h3>🍢 Chicken Seekh Kebab</h3>
+    <p>
+        Juicy minced chicken blended with traditional spices,
+        grilled on skewers for a smoky and flavorful taste.
+    </p>
+    <span>$12</span>
+</div>
+<div class="menu-card">
+    <h3>🍗 Chicken Broast</h3>
+    <p>
+        Crispy golden chicken pressure-fried to perfection,
+        juicy from inside and extra crunchy outside.
+    </p>
+    <span>$14</span>
+</div>
+<div class="menu-card">
+    <h3>🍛 Chicken Biryani</h3>
+    <p>
+        Fragrant basmati rice cooked with tender chicken,
+        aromatic spices, and traditional desi flavors.
+    </p>
+    <span>$13</span>
+</div>
+<div class="menu-card">
+    <h3>🌮 Chicken Taco</h3>
+    <p>
+        Soft tortilla filled with juicy chicken,
+        fresh lettuce, cheese, and special taco sauce.
+    </p>
+    <span>$9</span>
+</div>
+<div class="menu-card">
+    <h3>🧀 Mozzarella Sticks</h3>
+    <p>
+        Crispy golden fried cheese sticks with a soft,
+        gooey mozzarella center served with dipping sauce.
+    </p>
+    <span>$8</span>
+</div>
+<div class="menu-card">
+    <h3>🌯 Chicken Roll</h3>
+    <p>
+        Soft paratha wrapped with juicy chicken, fresh salad,
+        and special creamy sauce for a delicious bite.
+    </p>
+    <span>$7</span>
+</div>
+<div class="menu-card">
+    <h3>🥟 Chicken Momos</h3>
+    <p>
+        Soft steamed dumplings filled with seasoned chicken,
+        served with spicy red chutney and mayo dip.
+    </p>
+    <span>$8</span>
+</div>
+<div class="menu-card">
+    <h3>🟡 Pani Puri</h3>
+    <p>
+        Crispy hollow puris filled with spicy, tangy water,
+        potatoes, and chickpeas for a burst of flavor.
+    </p>
+    <span>$5</span>
+</div>
+<div class="menu-card">
+    <h3>🍜 Chicken Ramen</h3>
+    <p>
+        Warm and flavorful Japanese noodle soup with tender chicken,
+        soft noodles, and rich savory broth.
+    </p>
+    <span>$12</span>
+</div>
+<div class="menu-card">
+    <h3>🥟 Crispy Samosa</h3>
+    <p>
+        Golden and crispy pastry filled with spiced potatoes,
+        herbs, and traditional flavors, served with chutney.
+    </p>
+    <span>$4</span>
+</div>
+<div class="menu-card">
+    <h3>☕ Fresh Brewed Coffee</h3>
+    <p>
+        Rich and aromatic coffee made from carefully selected beans,
+        served hot for the perfect start to your day.
+    </p>
+    <span>$4</span>
+</div>
+<div class="menu-card">
+    <h3>🧃 Fresh Orange Juice</h3>
+    <p>
+        Refreshing juice made from freshly squeezed oranges,
+        packed with natural sweetness and vitamins.
+    </p>
+    <span>$5</span>
+</div>
+<div class="menu-card">
+    <h3>🥤 Chilled Soft Drink</h3>
+    <p>
+        Ice-cold and refreshing soft drink served chilled,
+        perfect to enjoy with your favorite meal.
+    </p>
+    <span>$3</span>
+</div>
+<div class="menu-card">
+    <h3>💧 Mineral Water</h3>
+    <p>
+        Pure and refreshing bottled mineral water,
+        served chilled for your comfort and hydration.
+    </p>
+    <span>Free</span>
+</div>
+<div class="menu-card">
+    <h3>🍰 Chocolate Cake</h3>
+    <p>
+        Soft and moist chocolate cake layered with rich
+        chocolate frosting for a delightful sweet treat.
+    </p>
+    <span>$6</span>
+</div>
+<div class="menu-card">
+    <h3>🍮 Fruit Custard</h3>
+    <p>
+        Smooth and creamy custard topped with fresh seasonal
+        fruits, creating a refreshing and delightful dessert.
+    </p>
+    <span>$5</span>
+</div>
+<div class="menu-card">
+    <h3>🍪 Chocolate Chip Cookies</h3>
+    <p>
+        Freshly baked cookies loaded with chocolate chips,
+        crispy on the outside and soft on the inside.
+    </p>
+    <span>$4</span>
+</div>
+<div class="menu-card">
+    <h3>🍮 Vanilla Pudding</h3>
+    <p>
+        Smooth and creamy vanilla pudding made with rich milk,
+        served chilled for a sweet and satisfying dessert.
+    </p>
+    <span>$5</span>
+</div>
+<div class="menu-card">
+    <h3>🍗 Chicken Wings</h3>
+    <p>
+        Crispy and juicy chicken wings tossed in our signature
+        seasoning and served with a delicious dipping sauce.
+    </p>
+    <span>$11</span>
+</div>
+<div class="menu-card">
+    <h3>🧄 Garlic Bread</h3>
+    <p>
+        Freshly baked bread brushed with garlic butter
+        and toasted until perfectly golden.
+    </p>
+    <span>$5</span>
+</div>
+<div class="menu-card">
+    <h3>🥔 Mashed Potatoes</h3>
+    <p>
+        Smooth and creamy mashed potatoes made with butter
+        and herbs for a comforting side dish.
+    </p>
+    <span>$6</span>
+</div>
+<div class="menu-card">
+    <h3>🥞 Pancakes</h3>
+    <p>
+        Soft and fluffy pancakes served with maple syrup
+        and a touch of sweetness in every bite.
+    </p>
+    <span>$8</span>
+</div>
+<div class="menu-card">
+    <h3>🧇 Belgian Waffles</h3>
+    <p>
+        Crispy on the outside and fluffy inside,
+        topped with syrup and fresh fruits.
+    </p>
+    <span>$9</span>
+</div>
+<div class="menu-card">
+    <h3>🍨 Ice Cream Sundae</h3>
+    <p>
+        Creamy ice cream topped with chocolate syrup,
+        nuts, and a cherry for the perfect dessert.
+    </p>
+    <span>$7</span>
+</div><div class="menu-card">
+    <h3>🧁 Vanilla Cupcake</h3>
+    <p>
+        Light and fluffy cupcake topped with smooth
+        vanilla frosting and colorful sprinkles.
+    </p>
+    <span>$4</span>
+</div>
+<div class="menu-card">
+    <h3>🥭 Mango Shake</h3>
+    <p>
+        A rich and refreshing blend of ripe mangoes
+        and chilled milk, served ice cold.
+    </p>
+    <span>$6</span>
+</div>
+<div class="menu-card">
+    <h3>🍫 Hot Chocolate</h3>
+    <p>
+        Warm and creamy chocolate drink made with rich cocoa,
+        perfect for a cozy and comforting treat.
+    </p>
+    <span>$5</span>
+</div>
+<div class="menu-card">
+    <h3>🌯 Beef Wrap</h3>
+    <p>
+        Tender beef wrapped with fresh vegetables
+        and creamy sauce in a soft tortilla.
+    </p>
+    <span>$10</span>
+</div>
+<div class="menu-card">
+    <h3>🍚 Chicken Fried Rice</h3>
+    <p>
+        Wok-fried rice with chicken, vegetables,
+        and flavorful Asian seasonings.
+    </p>
+    <span>$11</span>
+</div>
+<div class="menu-card">
+    <h3>🥘 Butter Chicken</h3>
+    <p>
+        Tender chicken cooked in a rich, creamy,
+        and mildly spiced tomato sauce.
+    </p>
+    <span>$15</span>
+</div>
+<div class="menu-card">
+    <h3>🍗 Grilled Chicken</h3>
+    <p>
+        Perfectly grilled chicken breast seasoned
+        with herbs and served hot and juicy.
+    </p>
+    <span>$13</span>
+</div>
+<div class="menu-card">
+    <h3>🐟 Fish & Chips</h3>
+    <p>
+        Crispy battered fish served with golden fries
+        and a tangy dipping sauce.
+    </p>
+    <span>$14</span>
+</div>
+<div class="menu-card">
+    <h3>🥗 Greek Salad</h3>
+    <p>
+        Fresh lettuce, tomatoes, olives, cucumbers,
+        and feta cheese with a light dressing.
+    </p>
+    <span>$9</span>
+</div>
+<div class="menu-card">
+    <h3>🥑 Avocado Salad</h3>
+    <p>
+        Fresh avocado combined with crisp vegetables
+        and a refreshing citrus dressing.
+    </p>
+    <span>$10</span>
+</div>
+<div class="menu-card">
+    <h3>🍔 Double Cheeseburger</h3>
+    <p>
+        Two juicy beef patties layered with melted cheese,
+        lettuce, and our special burger sauce.
+    </p>
+    <span>$14</span>
+</div>
+<div class="menu-card">
+    <h3>🍕 Pepperoni Pizza</h3>
+    <p>
+        Crispy crust topped with rich tomato sauce,
+        mozzarella cheese, and pepperoni slices.
+    </p>
+    <span>$16</span>
+</div>
+<div class="menu-card">
+    <h3>🥒 Cucumber Salad</h3>
+    <p>
+        Fresh cucumber slices tossed with herbs and a light
+        dressing for a refreshing and healthy side dish.
+    </p>
+    <span>$8</span>
+</div>
+<div class="menu-card">
+    <h3>🍋 Fresh Lemonade</h3>
+    <p>
+        A refreshing blend of fresh lemons, chilled water,
+        and sweetness served ice cold.
+    </p>
+    <span>$4</span>
+</div>
+<div class="menu-card">
+    <h3>🧋 Bubble Tea</h3>
+    <p>
+        Creamy tea blended with chewy tapioca pearls
+        for a fun and refreshing drink.
+    </p>
+    <span>$6</span>
+</div>
+<div class="menu-card">
+    <h3>🍓 Strawberry Milkshake</h3>
+    <p>
+        Rich and creamy milkshake made with fresh strawberries
+        and topped with whipped cream.
+    </p>
+    <span>$7</span>
+</div>
+<div class="menu-card">
+    <h3>🥛 Vanilla Milkshake</h3>
+    <p>
+        Smooth and creamy vanilla milkshake blended to
+        perfection and served chilled.
+    </p>
+    <span>$7</span>
+</div>
+<div class="menu-card">
+    <h3>🍩 Glazed Donuts</h3>
+    <p>
+        Soft and fluffy donuts coated with a sweet glaze
+        for the perfect dessert treat.
+    </p>
+    <span>$5</span>
+</div>
+<div class="menu-card">
+    <h3>🍫 Chocolate Brownies</h3>
+    <p>
+        Rich and fudgy brownies packed with chocolate
+        flavor in every bite.
+    </p>
+    <span>$6</span>
+</div>
+<div class="menu-card">
+    <h3>🍮 New York Cheesecake</h3>
+    <p>
+        Creamy cheesecake with a buttery crust,
+        served chilled and delicious.
+    </p>
+    <span>$8</span>
+</div>
+<div class="menu-card">
+    <h3>🍳 Cheese Omelette</h3>
+    <p>
+        Fluffy eggs cooked with melted cheese and
+        seasoned to perfection.
+    </p>
+    <span>$7</span>
+</div>
+<div class="menu-card">
+    <h3>🍨 Vanilla Ice Cream</h3>
+    <p>
+        Smooth and creamy vanilla ice cream made
+        with premium ingredients.
+    </p>
+    <span>$5</span>
+</div>
+<div class="menu-card">
+    <h3>🥓 Breakfast Platter</h3>
+    <p>
+        A hearty breakfast with eggs, toast, potatoes,
+        and your favorite breakfast sides.
+    </p>
+    <span>$12</span>
+</div>
+<div class="menu-card">
+    <h3>🥯 Bagel Sandwich</h3>
+    <p>
+        Fresh bagel filled with eggs, cheese, and
+        savory ingredients for a satisfying meal.
+    </p>
+    <span>$9</span>
+</div>
+<div class="menu-card">
+    <h3>🥞 French Toast</h3>
+    <p>
+        Golden toasted bread dipped in a rich egg mixture,
+        served with syrup and powdered sugar.
+    </p>
+    <span>$8</span>
+</div>
+<div class="menu-card">
+    <h3>🍔 Zinger Burger</h3>
+    <p>
+        Crispy fried chicken fillet with fresh lettuce,
+        mayo, and a soft sesame seed bun.
+    </p>
+    <span>$11</span>
+</div>
+<div class="menu-card">
+    <h3>🍕 BBQ Pizza</h3>
+    <p>
+        Smoky BBQ sauce topped with grilled chicken,
+        onions, and melted mozzarella cheese.
+    </p>
+    <span>$18</span>
+</div>
+<div class="menu-card">
+    <h3>🧀 Cheese Fries</h3>
+    <p>
+        Crispy fries smothered in melted cheese and
+        topped with savory seasonings.
+    </p>
+    <span>$8</span>
+</div>
+<div class="menu-card">
+    <h3>🍗 Popcorn Chicken</h3>
+    <p>
+        Bite-sized crispy chicken pieces seasoned with
+        flavorful spices and served hot.
+    </p>
+    <span>$9</span>
+</div>
+<div class="menu-card">
+    <h3>🍚 Chicken Pulao</h3>
+    <p>
+        Fragrant rice cooked with tender chicken and
+        aromatic spices for a comforting meal.
+    </p>
+    <span>$13</span>
+</div>
+<div class="menu-card">
+    <h3>🥘 Chicken Karahi</h3>
+    <p>
+        Traditional chicken karahi cooked with tomatoes,
+        green chilies, and authentic spices.
+    </p>
+    <span>$16</span>
+</div>
+<div class="menu-card">
+    <h3>🍖 Mutton Korma</h3>
+    <p>
+        Tender mutton slow-cooked in a rich and flavorful
+        gravy with traditional spices.
+    </p>
+    <span>$19</span>
+</div>
+<div class="menu-card">
+    <h3>🍗 Special Haleem</h3>
+    <p>
+        A rich blend of wheat, lentils, and meat cooked
+        slowly to create a hearty traditional dish.
+    </p>
+    <span>$14</span>
+</div>
+<div class="menu-card">
+    <h3>🍲 Beef Nihari</h3>
+    <p>
+        Slow-cooked beef stew prepared with aromatic spices
+        and served with fresh naan.
+    </p>
+    <span>$17</span>
+</div>
+<div class="menu-card">
+    <h3>🥡 Spring Rolls</h3>
+    <p>
+        Crispy rolls stuffed with vegetables and savory
+        fillings, served with dipping sauce.
+    </p>
+    <span>$8</span>
+</div>
+<div class="menu-card">
+    <h3>🍜 Udon Noodles</h3>
+    <p>
+        Thick Japanese noodles served in a rich broth
+        with fresh vegetables and toppings.
+    </p>
+    <span>$13</span>
+</div>
+<div class="menu-card">
+    <h3>🍚 Egg Fried Rice</h3>
+    <p>
+        Flavorful rice stir-fried with eggs, vegetables,
+        and savory seasonings.
+    </p>
+    <span>$10</span>
+</div>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h2>🍽 Foodie</h2>
+            <p>
+                Experience unforgettable flavors and exceptional dining.
+                Fresh ingredients, skilled chefs, and a warm atmosphere
+                await you at Foodie Restaurant.
+            </p>
+        </div>
+<div class="footer-section">
+    <h3>🍽 Have a Good Meal</h3>
+    <p>
+        Thank you for choosing Foodie Restaurant.
+        We hope every bite brings you joy and every
+        meal creates wonderful memories. Enjoy your
+        dining experience and visit us again soon!
+    </p>
+</div>
+        <div class="footer-section">
+            <h3>Opening Hours</h3>
+            <p>Monday - Friday: 10 AM - 10 PM</p>
+            <p>Saturday - Sunday: 8 AM - 12 AM</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Foodie Restaurant | Designed with ❤️ for food lovers.</p>
+    </div>
+</footer>
+
+</body>
+</html>

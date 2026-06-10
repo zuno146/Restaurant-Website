@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background-color: #111;
+            position: sticky;
+            top: 0;
+        }
+        .logo{
+            color: #ff6b00;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        .nav-links{
+            display: flex;
+            gap: 30px;
+        }
+        .nav-links a{
+            text-decoration: none;
+            color: white;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+        .nav-links a:hover{
+            color: #ff6b00;
+        }
+        .about{
+            padding: 80px 8%;
+            background-color: white; 
+        } 
+        .about-content{
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+        }
+        .about-content h2{
+            font-size: 2.5rem;
+            color: #ff6b00;
+            margin-bottom: 25px;
+        }
+        .about-content p{
+            font-size: 1.1rem;
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        .footer{
+            background: #111;
+            color: white;
+            padding: 60px 8% 20px;
+        }
+        .footer-content{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        .footer-section h2,
+        .footer-section h3{
+            color: #ff6b00;
+            margin-bottom: 15px;
+        }
+        .footer-section p{
+            line-height: 1.8;
+            color: #d1d1d1;
+        }
+        .footer-section a{
+            display: block;
+            color: #d1d1d1;
+            text-decoration: none;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+        .footer-section a:hover{
+            color: #ff6b00;
+            transform: translateX(5px);
+        }
+        .footer-bottom{
+            border-top: 1px solid #333;
+            padding-top: 20px;
+            text-align: center;
+            color: #999;
+        }    
+    </style>
+</head>
+<body>
+        <nav class="navbar">
+        <h1 class="logo">🍽 Foodie</h1>
+        <div class="nav-links">
+            <a href="index.html" target="_blank">Home</a>
+            <a href="menue.html" target="_blank">Menu</a>
+            <a href="special.html" target="_blank">Special Offers</a>
+            <a href="gallery.html" target="_blank">Gallery</a>
+            <a href="reservations.html" target="_blank">Reservations</a>
+            <a href="contact.html" target="_blank">Contact Us</a>
+            <a href="testimolian.html" target="_blank">Testimonials</a>
+        </div>
+    </nav>
+    <section class="about">
+    <div class="about-content">
+        <h2>About Us</h2>
+        <p>
+            Welcome to Foodie Restaurant, where great food meets great
+            hospitality. We are passionate about serving delicious meals
+            prepared with fresh ingredients and authentic recipes.
+        </p>
+        <p>
+            Our talented chefs create dishes that combine quality,
+            flavor, and creativity to give you an unforgettable dining
+            experience. Whether you're here for a family dinner, a
+            celebration, or a quick meal, Foodie is the perfect place
+            to satisfy your cravings.
+        </p>
+        <p>
+            At Foodie, every meal is made with care because we believe
+            good food brings people together.
+        </p>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h2>🍽 Foodie</h2>
+            <p>
+                Experience unforgettable flavors and exceptional dining.
+                Fresh ingredients, skilled chefs, and a warm atmosphere
+                await you at Foodie Restaurant.
+            </p>
+        </div>
+<div class="footer-section">
+    <h3>🍽 Have a Good Meal</h3>
+    <p>
+        Thank you for choosing Foodie Restaurant.
+        We hope every bite brings you joy and every
+        meal creates wonderful memories. Enjoy your
+        dining experience and visit us again soon!
+    </p>
+</div>
+        <div class="footer-section">
+            <h3>Opening Hours</h3>
+            <p>Monday - Friday: 10 AM - 10 PM</p>
+            <p>Saturday - Sunday: 8 AM - 12 AM</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Foodie Restaurant | Designed with ❤️ for food lovers.</p>
+    </div>
+</footer>
+</body>
+</html>
